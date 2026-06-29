@@ -1,0 +1,45 @@
+/* Page Background */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+}
+
+/* Center Content */
+.container {
+    width: 500px;
+    margin: 100px auto;
+    text-align: center;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+/* Heading */
+h1 {
+    color: #0077cc;
+    font-size: 50px;
+}
+
+/* Paragraph */
+p {
+    color: #555;
+    font-size: 18px;
+}
+
+/* Button */
+button {
+    background-color: #0077cc;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #005fa3;
+}

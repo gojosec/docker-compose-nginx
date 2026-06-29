@@ -1,0 +1,44 @@
+services:
+  site1:
+    image: nginx
+    container_name: mysite1
+    ports:
+      - "1234:80"
+    volumes:
+      - ./html/site1/:/usr/share/nginx/html
+    networks:
+      - mynet
+
+  site2:
+    image: nginx
+    container_name: mysite2
+    ports:
+      - "8080:80"
+    volumes:
+      - ./html/site2/:/usr/share/nginx/html
+    networks:
+      - mynet
+
+  site3:
+    image: nginx
+    container_name: mysite3
+    ports:
+      - "7835:80"
+    volumes:
+      - ./html/site3/:/usr/share/nginx/html
+    networks:
+      - mynet
+
+  website:
+    image: nginx
+    container_name: nginx
+    ports:
+      - "80:80"
+    networks:
+      - mynet
+
+
+
+networks:
+  mynet:
+    external: true
